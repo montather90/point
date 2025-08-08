@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Subscription Plans</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    h1 {
+      color: #333;
+    }
+    .plans {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .plan {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 280px;
+      transition: transform 0.3s ease;
+    }
+    .plan:hover {
+      transform: translateY(-5px);
+    }
+    .plan h2 {
+      color: #007BFF;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 32px;
+      color: #333;
+      margin: 15px 0;
+    }
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      color: #555;
+    }
+    .features li {
+      margin: 10px 0;
+    }
+    .btn, .whatsapp-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 8px 5px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+    .btn {
+      background-color: #007BFF;
+      color: white;
+    }
+    .btn:hover {
+      background-color: #0056b3;
+    }
+    .whatsapp-btn {
+      background-color: #25D366;
+      color: white;
+    }
+    .whatsapp-btn:hover {
+      background-color: #1ebc5b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Choose Your Plan</h1>
+    <div class="plans">
+      <div class="plan">
+        <h2>Monthly Plan</h2>
+        <div class="price">$50</div>
+        <ul class="features">
+          <li>Premium Services</li>
+          <li>24/7 Support</li>
+          <li>No Hidden Fees</li>
+        </ul>
+        <a href="#" class="btn">Subscribe Now</a>
+        <a class="whatsapp-btn" href="https://wa.me/07714992467?text=I%20want%20to%20subscribe%20to%20the%20Monthly%20Plan" target="_blank">
+          Contact via WhatsApp
+        </a>
+      </div>
+      <div class="plan">
+        <h2>Annual Plan</h2>
+        <div class="price">$500</div>
+        <ul class="features">
+          <li>Save $100 yearly</li>
+          <li>Premium Services</li>
+          <li>24/7 Support</li>
+          <li>No Hidden Fees</li>
+        </ul>
+        <a href="#" class="btn">Subscribe Now</a>
+        <a class="whatsapp-btn" href="https://wa.me/07714992467?text=I%20want%20to%20subscribe%20to%20the%20Annual%20Plan" target="_blank">
+          Contact via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
